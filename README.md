@@ -2,7 +2,6 @@
 
 [![License](https://img.shields.io/github/license/shsingh/ai-sec-lab)](https://github.com/shsingh/ai-sec-lab/blob/main/LICENSE)
 [![GitHub commit activity](https://img.shields.io/github/commit-activity/m/shsingh/ai-sec-lab)](https://github.com/shsingh/ai-sec-lab/graphs/commit-activity)
-[![Libraries.io dependency status for GitHub repo](https://img.shields.io/librariesio/github/shsingh/ai-sec-lab)](https://libraries.io/github/shsingh/ai-sec-lab)
 [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/shsingh/ai-sec-lab/main.svg)](https://results.pre-commit.ci/latest/github/shsingh/ai-sec-lab/main)
 [![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/shsingh/ai-sec-lab?label=OpenSSF%20Scorecard&style=flat)](https://api.securityscorecards.dev/projects/github.com/shsingh/ai-sec-lab)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/15100/badge.svg)](https://www.bestpractices.dev/projects/15100)
