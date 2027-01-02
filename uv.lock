@@ -36,7 +36,7 @@ requires-dist = [
     { name = "fastapi" },
     { name = "httpx" },
     { name = "jupyterlab", marker = "extra == 'notebooks'" },
-    { name = "laya", extras = ["serve"], specifier = "==0.6.0" },
+    { name = "laya", extras = ["serve"], specifier = "==0.7.2" },
     { name = "nbdev", specifier = ">=2.3" },
     { name = "nova-hunting", extras = ["semantic"] },
     { name = "torch", index = "https://download.pytorch.org/whl/cpu" },
@@ -1139,7 +1139,7 @@ wheels = [
 
 [[package]]
 name = "laya"
-version = "0.6.0"
+version = "0.7.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
@@ -1151,9 +1151,9 @@ dependencies = [
     { name = "transformers" },
     { name = "vegaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f7/70/7aaa894e7b5144eb3943f4f80e9104be39f911b65dd2ce96b9615bfef1e2/laya-0.6.0.tar.gz", hash = "sha256:e2f57f066cb044e9ecaa48d0be610571d3b58b55143273ed1a39152790e6d825", size = 2948876, upload-time = "2026-12-09T20:50:23.799Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d0/b2/70a7571655e1bb8ee20749f7a4d477f3e891ad31cc6c2962a45655aaef1f/laya-0.7.2.tar.gz", hash = "sha256:e0ae94f33067233981ef4ed7dfa7133a28f286e0b5f01b8b11f9b621a2a94ab8", size = 2977253, upload-time = "2027-01-02T06:43:50.278Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9a/62/b0e617e79a6caad7169feb7fcace28f14840adb52ebf8cfa3487427f26ad/laya-0.6.0-py3-none-any.whl", hash = "sha256:0ecfd1cd273f2bb7945d806f8a66c48623ca68270d433b07f0677b83697d480c", size = 1936814, upload-time = "2026-12-09T20:50:22.154Z" },
+    { url = "https://files.pythonhosted.org/packages/89/ee/2a79730d561e3be0d2aae166a8a4e691889f29da8cdc23881313d1f472bb/laya-0.7.2-py3-none-any.whl", hash = "sha256:cfbb8358bb21aa2da2529d92df372197b49dd1686c32710773ba9b937cc12540", size = 1946193, upload-time = "2027-01-02T06:43:48.703Z" },
 ]
 
 [package.optional-dependencies]
